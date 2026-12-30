@@ -15,6 +15,7 @@ public sealed class CannibalismMod : IMod
 
     public void Initialize(ModContext context)
     {
+        context.AddTranslations("MeitouRussian");
         context.AddSettings(Settings);
 
         context.AddSystem("cannibalism", _ => new CannibalismSystem(Settings), SystemAnchor.End);

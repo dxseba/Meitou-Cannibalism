@@ -1,0 +1,19 @@
+msgid ""
+msgstr ""
+"Language: ru_RU\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Eat Alive"
+msgstr "Съесть заживо"
+
+msgid "Enable Cannibalism"
+msgstr "Разрешить каннибализм"
+
+msgid "Shows Eat Alive on unconscious, caged or racked characters."
+msgstr "Шоу «Ешьте живьем» на бессознательных, закованных в клетку или разбитых персонажах."
+
+msgid "Hunger per hour"
+msgstr "Голод в час"
+
+msgid "Hunger an eater regains per in-game hour of biting (3 is full)."
+msgstr "Голод у едока восстанавливается за один игровой час укуса (3 полных)."
